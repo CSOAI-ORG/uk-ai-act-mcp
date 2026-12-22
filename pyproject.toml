@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "uk-ai-act-mcp"
-version = "1.0.9"
+version = "1.0.10"
 readme = "README.md"
 description = "UK AI regulation compliance tools for AI agents. Capabilities: UK risk classification, AISI alignment, EU-UK comparison, readiness assessment, impact assessment. Built by MEOK AI Labs."
 license = {file = "LICENSE"}
@@ -28,4 +28,5 @@ packages = ["."]
 only-include = ["server.py", "auth_middleware.py"]
 
 [project.scripts]
+uk-ai-act-mcp = "server:main"
 uk_ai_act_mcp = "server:main"
